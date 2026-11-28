@@ -20,8 +20,7 @@ Built and maintained by [Tech by Build](https://techbybuild.com) (Amsterdam, Net
 ## Install the Vinylscout CLI
 
 ```sh
-brew tap techbybuild/vinylscout-mcp https://github.com/techbybuild/vinylscout-mcp.git
-brew install techbybuild/vinylscout-mcp/vinylscout
+brew install techbybuild/vinylscout/vinylscout
 vinylscout search 'Fleetwood Mac Rumours' --limit 1
 ```
 

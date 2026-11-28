@@ -3,8 +3,7 @@
 Read Dutch vinyl and turntable prices from the public [Vinylscout API](https://vinylscout.nl/docs). The CLI writes JSON to stdout and errors to stderr. No API key is required.
 
 ```sh
-brew tap techbybuild/vinylscout-mcp https://github.com/techbybuild/vinylscout-mcp.git
-brew install techbybuild/vinylscout-mcp/vinylscout
+brew install techbybuild/vinylscout/vinylscout
 vinylscout search 'Fleetwood Mac Rumours' --limit 1
 vinylscout deals --max-price 25 --sort saved
 vinylscout search studio --sandbox
