@@ -1,5 +1,7 @@
 # Vinylscout MCP Server & Public API
 
+[![techbybuild/vinylscout-mcp MCP server](https://glama.ai/mcp/servers/techbybuild/vinylscout-mcp/badges/score.svg)](https://glama.ai/mcp/servers/techbybuild/vinylscout-mcp)
+
 Live Dutch vinyl LP price comparison across **15 Dutch & European web shops**, plus record players and replacement needles — accessible via a **free, public, read-only remote MCP server** and **JSON REST API** with zero authentication required.
 
 - **Website:** https://vinylscout.nl
