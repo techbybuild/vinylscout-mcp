@@ -1,7 +1,7 @@
 {
 	"name": "@vinylscout/cli",
-	"version": "1.0.0",
-	"description": "Official Vinylscout CLI for Dutch vinyl prices, deals, shops, the LP price index and turntables",
+	"version": "1.0.1",
+	"description": "Zero-dependency CLI for Vinylscout — query daily Dutch vinyl LP prices, shipping-inclusive deals, shop comparisons, the LP price index and turntables across 15 webshops.",
 	"keywords": [
 		"vinylscout",
 		"vinylscout-cli",
