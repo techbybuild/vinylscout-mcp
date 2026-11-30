@@ -8,11 +8,20 @@
     "url": "https://github.com/techbybuild/vinylscout-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://vinylscout.nl/api/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://vinylscout.nl/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
     }
   ]
 }
