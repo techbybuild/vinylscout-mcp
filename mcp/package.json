@@ -1,0 +1,39 @@
+{
+	"name": "@vinylscout/mcp",
+	"version": "1.0.0",
+	"description": "Zero-dependency MCP stdio bridge for Vinylscout, with Dutch vinyl LP prices, shop comparisons, and turntable specifications.",
+	"keywords": [
+		"vinylscout",
+		"mcp",
+		"vinyl",
+		"lp",
+		"record-prices",
+		"price-comparison",
+		"turntables",
+		"netherlands"
+	],
+	"homepage": "https://vinylscout.nl/mcp",
+	"bugs": {
+		"url": "https://github.com/techbybuild/vinylscout-mcp/issues",
+		"email": "mail@techbybuild.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/techbybuild/vinylscout-mcp.git",
+		"directory": "mcp"
+	},
+	"license": "MIT",
+	"author": "Tech by Build <mail@techbybuild.com> (https://techbybuild.com)",
+	"bin": {
+		"vinylscout-mcp": "bin/vinylscout-mcp.mjs"
+	},
+	"files": [
+		"bin"
+	],
+	"engines": {
+		"node": ">=22"
+	},
+	"publishConfig": {
+		"access": "public"
+	}
+}
