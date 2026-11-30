@@ -6,7 +6,7 @@ Zero-dependency **command-line interface** for **[Vinylscout](https://vinylscout
 - **Zero runtime dependencies** (Node.js 22+)
 - **Structured JSON to stdout** (scriptable with `jq`; errors go to stderr)
 - **Built-in fixture sandbox** (`--sandbox`) for deterministic testing
-- **Open Dutch LP Price Index under CC BY 4.0** — credit `Vinylscout.nl`
+- **Open data under CC BY 4.0** — credit `Vinylscout (vinylscout.nl)`
 
 ---
 
@@ -126,4 +126,4 @@ claude mcp add --transport http vinylscout https://vinylscout.nl/api/mcp
 
 ## License
 
-Package code: MIT. Monthly Dutch LP Price Index data returned by `vinylscout.nl`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (credit `Vinylscout.nl`).
+Package code: MIT. Underlying vinyl and turntable price data returned by `vinylscout.nl`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
