@@ -1,14 +1,31 @@
 {
-	"name": "@techbybuild/vinylscout",
+	"name": "@vinylscout/cli",
 	"version": "1.0.0",
 	"description": "Official Vinylscout CLI for Dutch vinyl prices, deals, shops, the LP price index and turntables",
+	"keywords": [
+		"vinylscout",
+		"vinylscout-cli",
+		"cli",
+		"vinyl",
+		"lp",
+		"record-prices",
+		"price-comparison",
+		"turntables",
+		"netherlands",
+		"api-client"
+	],
 	"homepage": "https://vinylscout.nl/cli",
+	"bugs": {
+		"url": "https://github.com/techbybuild/vinylscout-mcp/issues",
+		"email": "mail@techbybuild.com"
+	},
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/techbybuild/vinylscout-mcp.git",
 		"directory": "cli"
 	},
 	"license": "MIT",
+	"author": "Tech by Build <mail@techbybuild.com> (https://techbybuild.com)",
 	"bin": {
 		"vinylscout": "./bin/vinylscout.mjs"
 	},
@@ -19,7 +36,8 @@
 		"node": ">=22"
 	},
 	"scripts": {
-		"test": "node --test test/*.test.mjs"
+		"test": "node --test test/*.test.mjs",
+		"prepublishOnly": "npm test"
 	},
 	"publishConfig": {
 		"access": "public"
