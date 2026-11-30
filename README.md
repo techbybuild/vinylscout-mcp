@@ -123,3 +123,9 @@ Every HTML page on `vinylscout.nl` also returns clean Markdown when fetched with
 - Prices change daily — always mention the date and whether Dutch shipping is included.
 - Link users to the canonical `https://vinylscout.nl/lp/{slug}` or `https://vinylscout.nl/platenspeler/{slug}` URL returned by the API so they can verify live stock and visit the cheapest shop.
 - Vinylscout does not sell records itself; it independently compares prices across web shops.
+
+---
+
+## License
+
+Code, CLI, documentation, and examples: [MIT](./LICENSE). Underlying vinyl and turntable price data returned by `vinylscout.nl` (including [`data/lp-prijsindex.csv`](data/lp-prijsindex.csv)): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — credit `Vinylscout (vinylscout.nl)`.
