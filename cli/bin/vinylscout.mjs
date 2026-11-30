@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { parseArgs } from "node:util";
 
-const VERSION = "1.0.2";
+const VERSION = "1.0.3";
 const USER_AGENT = `@vinylscout/cli/${VERSION}`;
 
 const HELP = `Usage: vinylscout <command> [argument] [options]

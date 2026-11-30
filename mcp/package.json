@@ -1,6 +1,6 @@
 {
 	"name": "@vinylscout/mcp",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Zero-dependency MCP stdio bridge for Vinylscout, with Dutch vinyl LP prices, shop comparisons, and turntable specifications.",
 	"keywords": [
 		"vinylscout",

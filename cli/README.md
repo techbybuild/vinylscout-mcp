@@ -95,17 +95,7 @@ https://vinylscout.nl/api/mcp
 claude mcp add --transport http vinylscout https://vinylscout.nl/api/mcp
 ```
 
-### Exposed Read-Only MCP Tools
-
-| Tool | Description |
-| :--- | :--- |
-| `search_vinyl` | Search vinyl LPs by artist or album title to find canonical album slugs. |
-| `get_album_prices` | Fetch all shop prices, shipping-inclusive totals for the Netherlands, and price history for an album slug. |
-| `get_vinyl_deals` | Find LPs currently priced below their 30-day normal price, with price and sort filters. |
-| `list_vinyl_shops` | List tracked vinyl webshops with shipping costs, free-shipping thresholds, and median prices. |
-| `get_lp_price_index` | Read the monthly Dutch new-LP Price Index (CC BY 4.0, cite `Vinylscout.nl`). |
-| `compare_record_players` | Filter and compare turntables by budget, Bluetooth, built-in preamp, automatic operation, speakers, and USB. |
-| `get_record_player` | Get full specifications, current shop offers, and compatible replacement needles for a turntable slug. |
+The [live MCP documentation](https://vinylscout.nl/mcp#tools) lists the read-only tools, including daily album price history and shop catalog browsing. To connect a client over stdio, use [`@vinylscout/mcp`](https://www.npmjs.com/package/@vinylscout/mcp).
 
 ---
 

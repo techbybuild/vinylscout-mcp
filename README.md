@@ -81,13 +81,15 @@ curl -s -X POST https://vinylscout.nl/api/mcp \
 
 | Tool | Description |
 | :--- | :--- |
-| `search_vinyl` | Search vinyl LPs sold in the Netherlands by artist and/or title, returning today's lowest prices (excl. and incl. NL shipping) and canonical slugs. |
-| `get_album_prices` | Get full per-shop prices (plate price, NL shipping cost, total price), EAN, and price history summary for one album slug. |
+| `search_vinyl` | Find albums by artist or title. Results include canonical slugs and a summary of the cheapest current prices. |
+| `get_album_prices` | Compare current shop offers for one album slug, including Dutch shipping, totals where known, the EAN, and a price-history summary. |
+| `get_album_price_history` | Get daily lowest recorded item prices for the default edition of one album, excluding shipping. Defaults to 90 days and supports up to 365. |
 | `get_vinyl_deals` | Get today's genuine LP price drops (≥ 5% below 30-day normal price), filterable by price range and sortable by discount %, euros saved, or lowest price. |
 | `list_vinyl_shops` | List all 15 tracked Dutch & EU vinyl shops with verified shipping rates to the Netherlands, free-shipping thresholds, album counts, and median LP prices. |
+| `list_shop_albums` | Browse tracked LP editions at one shop, with Dutch shipping where known, optional artist or title filtering, and cursor pagination. |
 | `get_lp_price_index` | Get the monthly Dutch LP price index (median & mean lowest price, album count, MoM & YoY change on identical albums; CC BY 4.0). |
-| `compare_record_players` | Filter and compare record players (Coolblue, bol.com, Conrad) by budget, Bluetooth, built-in preamp, automatic operation, built-in speakers, or USB. |
-| `get_record_player` | Get verified specs, per-shop live prices, and the compatible replacement needle for one record player slug. |
+| `compare_record_players` | Shortlist record players by model name, budget, or verified features and get slugs for a closer look. |
+| `get_record_player` | Get full shop offers, verified specifications, and the compatible replacement needle for one record player slug. |
 
 ---
 
