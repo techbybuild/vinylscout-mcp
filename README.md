@@ -23,8 +23,11 @@ Built and maintained by [Tech by Build](https://techbybuild.com) (Amsterdam, Net
 ## Install the Vinylscout CLI
 
 ```sh
+npm install -g @vinylscout/cli
+# or without installing:
+npx @vinylscout/cli search 'Fleetwood Mac Rumours' --limit 1
+# or via Homebrew:
 brew install techbybuild/vinylscout/vinylscout
-vinylscout search 'Fleetwood Mac Rumours' --limit 1
 ```
 
 See the [CLI documentation](./cli/README.md) for usage.
