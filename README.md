@@ -53,6 +53,21 @@ https://vinylscout.nl/api/mcp
 }
 ```
 
+### Local stdio via npm
+
+For clients that launch a local MCP command, use the [Vinylscout stdio bridge](https://www.npmjs.com/package/@vinylscout/mcp). It requires Node.js 22 or later.
+
+```json
+{
+  "mcpServers": {
+    "vinylscout": {
+      "command": "npx",
+      "args": ["-y", "@vinylscout/mcp"]
+    }
+  }
+}
+```
+
 ### Quick Test (`curl`)
 ```bash
 curl -s -X POST https://vinylscout.nl/api/mcp \
